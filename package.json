@@ -1,0 +1,49 @@
+{
+  "name": "ultra-bet-bot",
+  "version": "2.0.0",
+  "description": "Telegram Betting Bot for 6LOTTERY, 777BIGWIN, CKLOTTERY with AI predictions",
+  "main": "ULTRA.js",
+  "scripts": {
+    "start": "node ULTRA.js",
+    "dev": "nodemon ULTRA.js",
+    "pm2": "pm2 start ULTRA.js --name ultra-bot",
+    "pm2-stop": "pm2 stop ultra-bot",
+    "pm2-restart": "pm2 restart ultra-bot",
+    "pm2-logs": "pm2 logs ultra-bot"
+  },
+  "keywords": [
+    "telegram",
+    "betting-bot",
+    "lottery",
+    "ai-prediction",
+    "6lottery",
+    "bigwin",
+    "cklottery",
+    "martingale",
+    "dalembert"
+  ],
+  "author": "EvilDenom",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.15.3",
+    "axios": "^1.6.2",
+    "canvas": "^2.11.2",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "crypto": "^1.0.1",
+    "https": "^1.0.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EvilDenom/ultra-bet-bot"
+  },
+  "bugs": {
+    "url": "https://github.com/EvilDenom/ultra-bet-bot/issues"
+  },
+  "homepage": "https://github.com/EvilDenom/ultra-bet-bot#readme"
+}
